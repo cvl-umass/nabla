@@ -22,7 +22,7 @@ train:
     long_captions: true
     dot_size: 15
     line_thickness: 10
-    skeleton_sparse: false
+    skeleton_sparse: true
 
   optimizer:
     type: "Prodigy"

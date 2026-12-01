@@ -351,7 +351,10 @@ def main():
             condition_size=tuple(config['train']['dataset']['condition_size']),
             target_size=tuple(config['train']['dataset']['target_size']),
             return_raw=False, 
-            long_captions=config['train']['dataset'].get('long_captions', False)
+            long_captions=config['train']['dataset'].get('long_captions', False),
+            skeleton_sparse=config['train']['dataset'].get('skeleton_sparse', True),
+            dot_size=config['train']['dataset'].get('dot_size', 15),
+            line_thickness=config['train']['dataset'].get('line_thickness', 10)
         )
     elif args.dataset == 'inat':
         dataset = INatDataset(
